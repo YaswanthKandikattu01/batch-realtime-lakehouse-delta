@@ -1,0 +1,6 @@
+order_id,customer_id,order_ts,country,product_id,product_name,category,unit_price,quantity
+ORD-1001,CUST-1,2025-01-10T10:15:00Z,India,P-1001,Wireless Mouse,Electronics,799.0,1
+ORD-1002,CUST-2,2025-01-10T10:20:00Z,USA,P-1002,Mechanical Keyboard,Electronics,2499.0,1
+ORD-1003,CUST-3,2025-01-10T11:00:00Z,India,P-1003,Noise Cancelling Headphones,Audio,4999.0,2
+ORD-1004,CUST-4,2025-01-10T11:30:00Z,Germany,P-1004,Smart Watch,Wearables,3499.0,1
+ORD-1005,CUST-5,2025-01-10T12:00:00Z,Canada,P-1005,Running Shoes,Sports,1999.0,1
